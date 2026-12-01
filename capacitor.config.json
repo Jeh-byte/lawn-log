@@ -1,0 +1,6 @@
+{
+  "appId": "io.github.jehbyte.lawnlog",
+  "appName": "Lawn Log",
+  "webDir": "www",
+  "loggingBehavior": "production"
+}
